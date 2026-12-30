@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "YOUR_BRAND_NAME",
+  "legalName": "YOUR_LEGAL_OR_PARENT_ENTITY",
+  "url": "https://example.com/",
+  "logo": "https://example.com/path-to-logo.png",
+  "email": "info@example.com",
+  "telephone": "+910000000000",
+  "description": "Concise factual description of your organization and core services.",
+  "sameAs": [
+    "https://www.linkedin.com/company/your-brand/",
+    "https://x.com/yourbrand",
+    "https://www.facebook.com/yourbrand",
+    "https://www.crunchbase.com/organization/yourbrand"
+  ]
+}
