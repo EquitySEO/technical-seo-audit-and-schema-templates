@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Technical SEO Services",
+  "serviceType": "Search Engine Optimization",
+  "description": "Comprehensive crawlability, indexation, site architecture, and Core Web Vitals optimization.",
+  "url": "https://example.com/technical-seo/",
+  "provider": {
+    "@type": "Organization",
+    "name": "YOUR_BRAND_NAME",
+    "url": "https://example.com/"
+  },
+  "areaServed": "IN"
+}
